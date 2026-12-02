@@ -1,0 +1,14 @@
+{
+ "about": "Every number the run decides with, fixed before any reading (METHOD.md, 'Checks and controls' and 'Delivery rule'). The steps read them from here. pool: the sets pool.py draws (the set scr is drawn and written but not answered in this run: the negatives share its seeded generator); c1: the unit, its reads, checks and top-up.",
+ "pool": {"kinds": "all", "per_kind": 128, "samples": 4, "seed": "c2b-pool", "screen_per_kind": 40, "screen_seed": "c2b-screen",
+          "negatives": {"math_train": 200, "gsm8k_train": 200, "mmlupro": 200, "ifsynth": 200}, "negatives_seed": 2031,
+          "screen_other": {"math_train": 200, "mmlupro": 200, "ifsynth": 150}, "screen_samples": 2},
+ "c1": {"layers": [12, 16, 20, 23], "max_units": 2, "other_positions_per_sample": 10, "letter_mode_reads": 800,
+        "unlettered_puzzle_reads": 600, "max_read_tokens": 30000, "doses": [1.0, 1.5, 2.5], "margin": 1.0,
+        "min_negative_positions": 20000, "min_held_out_positives": 15, "max_relative_change_per_tensor": 0.4,
+        "topup": {"target_positives": 24, "samples": 4, "per_kind_max": 96, "max_puzzles": 192, "seed": "c2b-topup"},
+        "checks": {"held_out_recall_min": 0.5, "held_out_negative_firing_max": 0, "correct_letter_min": 0.5,
+                   "letter_mode_kept_min": 0.98, "control_to_letter_max_share_of_unit": 0.5}},
+ "clock_minutes": {"setup_end": 15, "reads_end": 105, "diag_end": 115, "topup_end": 145, "c1_end": 190,
+                   "upload_end": 200, "last_start": 320, "stop_margin": 40}
+}
